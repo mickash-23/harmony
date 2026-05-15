@@ -1,0 +1,50 @@
+# Private workspace — NEVER commit real medical or educational data
+workspace/
+private/
+patient-data/
+
+# User-specific files with real data
+**/USER.md
+**/ADHD_Journal.md
+**/symptom-tracker-active.md
+**/medication-log-active.md
+**/qa-log-active.md
+
+# Medical records and documents
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.csv
+
+# Images of medical documents
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.bmp
+
+# Reports with real data
+reports/
+exports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
