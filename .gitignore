@@ -3,9 +3,11 @@ workspace/
 private/
 patient-data/
 
-# User-specific files with real data
+# User-specific files with real data (not shipped templates/)
 **/USER.md
+!templates/USER.md
 **/ADHD_Journal.md
+!templates/ADHD_Journal.md
 **/symptom-tracker-active.md
 **/medication-log-active.md
 **/qa-log-active.md
